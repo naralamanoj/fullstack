@@ -1,0 +1,67 @@
+﻿
+> build
+> vite build
+
+[36mvite v7.3.3 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 3 modules transformed.
+node.exe : [31mΓ£ù[39m 
+Build failed in 510ms
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: ([31mΓ£  
+  ù[39m Build failed in 5   
+ 10ms:String) [], RemoteE    
+xception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+[31merror during build:
+[31m[vite:css] [postcss] It 
+looks like you're trying to 
+use `tailwindcss` directly 
+as a PostCSS plugin. The 
+PostCSS plugin has moved to 
+a separate package, so to 
+continue using Tailwind CSS 
+with PostCSS you'll need to 
+install 
+`@tailwindcss/postcss` and 
+update your PostCSS 
+configuration.[31m
+file: [36mC:/Users/Manoj N/D
+ownloads/insight-flow-main/in
+sight-flow-main/src/styles.cs
+s:undefined:NaN[31m
+    at ft (C:\Users\Manoj N\D
+ownloads\insight-flow-main\in
+sight-flow-main\node_modules\
+tailwindcss\dist\lib.js:38:16
+43)
+    at LazyResult.runOnRoot 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\postcss\li
+b\lazy-result.js:361:16)
+    at LazyResult.runAsync 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\postcss\li
+b\lazy-result.js:290:26)
+    at LazyResult.async 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\postcss\li
+b\lazy-result.js:192:30)
+    at LazyResult.then 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\postcss\li
+b\lazy-result.js:449:17)[39m

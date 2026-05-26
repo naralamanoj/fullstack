@@ -1,0 +1,150 @@
+﻿
+> build
+> vite build
+
+[36mvite v7.3.3 [32mbuilding client environment for production...[36m[39m
+transforming...
+node.exe : Error: Cannot 
+apply unknown utility class 
+`bg-background`
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Error:   
+  Cannot a...`bg-backgroun   
+ d`:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+    at onInvalidCandidate 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\tailwindcs
+s\dist\lib.js:21:1511)
+    at Ne (C:\Users\Manoj N\D
+ownloads\insight-flow-main\in
+sight-flow-main\node_modules\
+tailwindcss\dist\lib.js:16:38
+783)
+    at C:\Users\Manoj N\Downl
+oads\insight-flow-main\insigh
+t-flow-main\node_modules\tail
+windcss\dist\lib.js:21:355
+    at zr (C:\Users\Manoj N\D
+ownloads\insight-flow-main\in
+sight-flow-main\node_modules\
+tailwindcss\dist\lib.js:3:173
+3)
+    at I (C:\Users\Manoj N\Do
+wnloads\insight-flow-main\ins
+ight-flow-main\node_modules\t
+ailwindcss\dist\lib.js:3:1377
+)
+    at Ee (C:\Users\Manoj N\D
+ownloads\insight-flow-main\in
+sight-flow-main\node_modules\
+tailwindcss\dist\lib.js:21:17
+2)
+    at vn (C:\Users\Manoj N\D
+ownloads\insight-flow-main\in
+sight-flow-main\node_modules\
+tailwindcss\dist\lib.js:38:29
+4)
+    at async kn 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\tailwindcs
+s\dist\lib.js:38:631)
+    at async Xr 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\@tailwindc
+ss\node\dist\index.js:10:3415
+)
+    at async E 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\@tailwindc
+ss\postcss\dist\index.js:10:3
+983)
+[32mΓ£ô[39m 150 modules transformed.
+[31mΓ£ù[39m Build failed 
+in 1.07s
+[31merror during build:
+[31m[vite:css] [postcss] 
+tailwindcss: C:/Users/Manoj N
+/Downloads/insight-flow-main/
+insight-flow-main/src/styles.
+css:1:1: Cannot apply 
+unknown utility class 
+`bg-background`[31m
+file: [36mC:/Users/Manoj N/D
+ownloads/insight-flow-main/in
+sight-flow-main/src/styles.cs
+s:1:0[31m
+    at Input.error 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\postcss\li
+b\input.js:135:16)
+    at Root.error 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\postcss\li
+b\node.js:146:32)
+    at Object.Once 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\@tailwindc
+ss\postcss\dist\index.js:10:6
+917)
+    at async 
+LazyResult.runAsync 
+(C:\Users\Manoj N\Downloads\i
+nsight-flow-main\insight-flow
+-main\node_modules\postcss\li
+b\lazy-result.js:293:11)
+    at async runPostCSS (file
+:///C:/Users/Manoj%20N/Downlo
+ads/insight-flow-main/insight
+-flow-main/node_modules/vite/
+dist/node/chunks/config.js:30
+165:19)
+    at async compilePostCSS (
+file:///C:/Users/Manoj%20N/Do
+wnloads/insight-flow-main/ins
+ight-flow-main/node_modules/v
+ite/dist/node/chunks/config.j
+s:30149:6)
+    at async compileCSS (file
+:///C:/Users/Manoj%20N/Downlo
+ads/insight-flow-main/insight
+-flow-main/node_modules/vite/
+dist/node/chunks/config.js:30
+079:26)
+    at async Object.handler (
+file:///C:/Users/Manoj%20N/Do
+wnloads/insight-flow-main/ins
+ight-flow-main/node_modules/v
+ite/dist/node/chunks/config.j
+s:29612:54)
+    at async transform (file:
+///C:/Users/Manoj%20N/Downloa
+ds/insight-flow-main/insight-
+flow-main/node_modules/rollup
+/dist/es/shared/node-entry.js
+:21678:16)
+    at async 
+ModuleLoader.addModuleSource 
+(file:///C:/Users/Manoj%20N/D
+ownloads/insight-flow-main/in
+sight-flow-main/node_modules/
+rollup/dist/es/shared/node-en
+try.js:21906:36)[39m
